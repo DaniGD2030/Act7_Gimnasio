@@ -1,0 +1,264 @@
+*{
+    font-family: "Figtree", sans-serif;
+}
+.navbar{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+img{
+    border-radius: 50%;
+    width: 70px;
+    height: 50px;
+}
+.menu{
+    background: none;
+    border-radius: 10px;
+    justify-content: center;
+    text-align: center;
+}
+.caja{
+    color: white;
+    border-radius: 10px;
+    justify-content: center;
+    text-align: center;
+    margin-top: 50px;
+}
+.nav-item{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+header{
+    background-image: url('../images/fondo.png');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    color: white;
+    
+}
+
+.text-first{
+    font-size: 2em;
+    font-weight: bolder;
+    margin-top: 20px;
+    color: orangered;
+}
+
+.principal{
+    color: white;
+    font-size: 5em;
+    font-weight:bolder;
+    margin-top: 20px;
+}
+
+.text-des{
+    color: white;
+    font-size: 1.5em;
+    margin-top: 20px;
+    justify-content: center;
+    text-align: center;
+}
+
+.more{
+    background-color: orangered;
+    color: white;
+    border-radius: 5px;
+    font-size: 1em;
+    margin: 30px;
+    text-decoration: none;
+}
+
+.btn{
+    background-color: orangered;
+    color: white;
+    border-radius: 5px;
+    border-color: orangered;
+}
+
+.motivos{
+    background-image: url('../images/fondo2.jpg');
+    color: white;
+    text-align: center;
+    padding: 50px;
+}
+.services{
+    background-color: rgb(11, 11, 11);
+    color: white;
+    text-align: center;
+    padding: 50px;
+
+}
+.text-ini{
+    font-size: 1em;
+    color: orangered;
+    text-align: left;
+    font-weight: 600;
+    margin-top: 20px;
+    margin-left: 70px;
+}
+.text-subtitle{
+    font-size: 3em;
+    text-align: left;
+    font-weight: bolder;
+    margin-left: 70px;
+}
+
+.column{
+    margin: 20px;
+    vertical-align: right;
+}
+
+.icono{
+    background-color: rgb(106, 103, 103);
+    color: rgba(227, 69, 21, 0.902);
+    border-radius: 5%;
+    width: 80px;
+    height: 80px;
+    display: inline-block;
+    line-height: 80px;
+    margin-bottom: 10px;
+}
+
+
+.text-one{
+    color: orangered;
+    font-size: 1em;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.text-two{
+    font-size: 3em;
+    margin-bottom: 20px;
+    font-weight: bolder;
+}
+.ser{
+    width: auto;
+    height: 200px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.cuadro-ser{
+   margin-left:15px;
+   margin-right:15px;
+}
+.border{
+    border: 2px solid rgb(236, 95, 35);
+    border-radius: 10px;
+    height: 380px;
+    width: auto;
+    padding: 5px;
+    margin: 15px;
+}
+.img-mo{
+    width: 600px;
+    height: 500px;
+    border-radius: 60%;
+    border-color: orangered;
+    border-style:groove;
+    margin: 20px;
+    text-align: left;
+}
+h4{
+    font-weight: bold;
+}
+.text{
+    font-size: 2em;
+    margin-top: 100px;
+    margin-bottom: 10px;
+    text-align: center;
+    color: orangered;
+}
+
+
+.galeria{
+    background-color: rgb(27, 26, 26);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.galeria img{
+    width: 600px;
+    height: 800px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+.contac{
+    background-color: orangered;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    text-align: center;
+}
+footer ul{
+    display: flex;
+    justify-content: center;
+
+}
+
+footer ul li{
+    list-style: none;
+    margin: 0 15px;
+}
+
+/*Diseño adaptativo o responsivo*/
+@media (max-width:550px){
+    .btn{
+        font-size: 0.8em;
+
+    }
+    .principal{
+        font-size: 3em;
+    }
+    .text-des{
+        font-size: 1em;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+    .text-subtitle{
+        font-size: 2em;
+        margin-left: 20px;
+    }
+    .img-mo{
+        width: 300px;
+        height: 250px;
+        margin: 10px;
+    }
+   
+    .galeria img{
+        width: 200px;
+        height: 300px;
+    }
+    .more{
+        font-size: 0.8em;
+        padding: 3px;
+        margin: 10px;
+    }
+    .row > .col-md {
+        width: 100%;
+        padding-left: 15px;
+        padding-right: 15px;
+        display: flex; 
+        text-align: center; 
+        align-items: center; 
+    }
+    .ser {
+        width: 80px; 
+        height: 80px;
+        object-fit: cover;
+        flex-shrink: 0; 
+        margin-right: 15px; 
+        border-radius: 5px; 
+    }
+    .col-md h4 {
+        font-size: 1.1em; 
+        margin-bottom: 5px; 
+    }
+
+    .col-md p {
+        display: none; 
+    }
+}
